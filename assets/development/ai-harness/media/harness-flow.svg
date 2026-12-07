@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 380" width="960" height="380" role="img" aria-labelledby="title description">
+  <title id="title">병렬 개발 하네스</title>
+  <desc id="description">공용 작업 지침으로 작업 A와 B를 분리한다. 독립 리뷰와 범위별 검증을 거쳐 다음 세션에 기록을 전달한다.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1"><stop stop-color="#0d1828"/><stop offset="1" stop-color="#122739"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 9 9" refX="7" refY="4.5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M1 1l6 3.5L1 8" fill="none" stroke="#78c6bf" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect width="960" height="380" rx="22" fill="url(#background)"/>
+  <rect x="1" y="1" width="958" height="378" rx="21" fill="none" stroke="#305269"/>
+  <g fill="none" stroke="#78c6bf" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M232 218h24v-51h23"/>
+    <path d="M232 218h24v51h23"/>
+    <path d="M458 167h27v51h20"/>
+    <path d="M458 269h27v-51h20"/>
+    <path d="M716 218h29"/>
+  </g>
+  <g stroke-width="1.2">
+    <rect x="44" y="165" width="188" height="106" rx="12" fill="#163447" stroke="#43738a"/>
+    <rect x="288" y="121" width="170" height="87" rx="12" fill="#142c3e" stroke="#3d637a"/>
+    <rect x="288" y="226" width="170" height="87" rx="12" fill="#142c3e" stroke="#3d637a"/>
+    <rect x="514" y="165" width="202" height="106" rx="12" fill="#183841" stroke="#66aaa7"/>
+    <rect x="754" y="165" width="162" height="106" rx="12" fill="#223344" stroke="#8f775c"/>
+  </g>
+  <g font-family="system-ui, Apple SD Gothic Neo, Malgun Gothic, sans-serif">
+    <text x="44" y="57" font-size="29" font-weight="700" fill="#f1f7fb">병렬 개발 하네스</text>
+    <text x="44" y="86" font-size="16" fill="#b8cfdf">작업은 분리하고, 리뷰와 검증의 근거는 한곳에 남깁니다.</text>
+    <g fill="#f1f7fb" font-size="18" font-weight="700">
+      <text x="61" y="203">공용 작업 지침</text>
+      <text x="305" y="154">작업 A</text>
+      <text x="305" y="259">작업 B</text>
+      <text x="531" y="203">교차 리뷰 · 검증</text>
+      <text x="771" y="203">인수인계</text>
+    </g>
+    <g fill="#b8cfdf" font-size="14">
+      <text x="61" y="231">기준 커밋 · 담당 범위</text>
+      <text x="61" y="252">완료 조건</text>
+      <text x="305" y="180">브랜치 · worktree</text>
+      <text x="305" y="285">브랜치 · worktree</text>
+      <text x="531" y="231">변경분과 영향 확인</text>
+      <text x="531" y="252">수정 후 관련 검사 재실행</text>
+      <text x="771" y="231">결과 · 미확인 항목</text>
+      <text x="771" y="252">다음 작업 한 가지</text>
+      <text x="44" y="349">Git으로 변경을 분리하고, PR 또는 작업 기록에서 다음 세션에 이어 줍니다.</text>
+    </g>
+  </g>
+</svg>
